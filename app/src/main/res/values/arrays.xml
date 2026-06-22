@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="record_types">
+        <item>Lab Report</item>
+        <item>X-Ray</item>
+        <item>MRI Scan</item>
+        <item>CT Scan</item>
+        <item>ECG</item>
+        <item>Ultrasound</item>
+        <item>Blood Test</item>
+        <item>Prescription</item>
+        <item>Discharge Summary</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="blood_groups">
+        <item>A+</item>
+        <item>A-</item>
+        <item>B+</item>
+        <item>B-</item>
+        <item>O+</item>
+        <item>O-</item>
+        <item>AB+</item>
+        <item>AB-</item>
+    </string-array>
+
+    <string-array name="genders">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+        <item>Prefer not to say</item>
+    </string-array>
+</resources>

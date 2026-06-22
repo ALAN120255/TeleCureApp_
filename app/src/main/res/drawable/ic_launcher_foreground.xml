@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20 A34,34 0 1,1 53.99,20 Z"/>
+
+    <!-- Medical Cross horizontal bar -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M34,48 L74,48 L74,60 L34,60 Z"/>
+
+    <!-- Medical Cross vertical bar -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M48,34 L60,34 L60,74 L48,74 Z"/>
+
+</vector>

@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "789440409902",
+    "firebase_url": "https://telecure-app-default-rtdb.firebaseio.com",
+    "project_id": "telecure-app",
+    "storage_bucket": "telecure-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:789440409902:android:42b7e9954f2694fb430abf",
+        "android_client_info": {
+          "package_name": "com.example.telecure"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "789440409902-md6gmqh68obdf2eskjd0up9l2is66h3g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGEbIyhozU-q2oxrRgWlontqn_yJWvZxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "789440409902-md6gmqh68obdf2eskjd0up9l2is66h3g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:789440409902:android:aace69409797a7ee430abf",
+        "android_client_info": {
+          "package_name": "com.telemedicine"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "789440409902-md6gmqh68obdf2eskjd0up9l2is66h3g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGEbIyhozU-q2oxrRgWlontqn_yJWvZxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "789440409902-md6gmqh68obdf2eskjd0up9l2is66h3g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

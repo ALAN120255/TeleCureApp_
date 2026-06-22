@@ -1,0 +1,100 @@
+// ============================================================
+// SAMPLE DOCTOR SEED DATA
+// Run this in Firebase Console → Firestore → Start Collection
+// Collection ID: "doctors"
+// Or use this in a one-time Kotlin script / Firebase Admin SDK
+// ============================================================
+
+/*
+  DOCTOR 1
+  Document ID: (auto-generate or use uid)
+  Fields:
+    uid: "doctor_001"
+    name: "Sarah Johnson"
+    email: "dr.sarah@telecure.com"
+    phone: "+27821234567"
+    specialty: "General Physician"
+    qualification: "MBChB, MMed (Family Medicine)"
+    experience: 8
+    rating: 4.8
+    reviewCount: 124
+    consultationFee: 350.0
+    about: "Dr. Sarah Johnson is a highly experienced general physician with 8 years of practice. She specialises in preventive care and chronic disease management."
+    hospital: "Netcare Christiaan Barnard Memorial Hospital"
+    isAvailable: true
+    availableDays: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
+    languages: ["English", "Afrikaans"]
+    profileImageUrl: ""
+
+  DOCTOR 2
+  Document ID: (auto-generate)
+  Fields:
+    uid: "doctor_002"
+    name: "James Okonkwo"
+    email: "dr.james@telecure.com"
+    specialty: "Cardiologist"
+    qualification: "MBChB, FCP(SA), Cert Cardiology"
+    experience: 14
+    rating: 4.9
+    reviewCount: 208
+    consultationFee: 600.0
+    about: "Dr. Okonkwo is a leading cardiologist with expertise in interventional cardiology and heart failure management."
+    hospital: "Groote Schuur Hospital"
+    isAvailable: true
+    availableDays: ["Monday", "Wednesday", "Friday"]
+    languages: ["English"]
+
+  DOCTOR 3
+  Document ID: (auto-generate)
+  Fields:
+    uid: "doctor_003"
+    name: "Priya Naidoo"
+    email: "dr.priya@telecure.com"
+    specialty: "Dermatologist"
+    qualification: "MBChB, FCDerm(SA)"
+    experience: 6
+    rating: 4.7
+    reviewCount: 89
+    consultationFee: 450.0
+    about: "Dr. Naidoo specialises in medical and cosmetic dermatology, treating conditions from acne and eczema to skin cancer screening."
+    hospital: "Milpark Hospital"
+    isAvailable: true
+    availableDays: ["Tuesday", "Thursday", "Saturday"]
+    languages: ["English", "Zulu", "Tamil"]
+
+  DOCTOR 4
+  Document ID: (auto-generate)
+  Fields:
+    uid: "doctor_004"
+    name: "David van der Merwe"
+    email: "dr.david@telecure.com"
+    specialty: "Pediatrician"
+    qualification: "MBChB, FCPaed(SA)"
+    experience: 11
+    rating: 4.9
+    reviewCount: 312
+    consultationFee: 500.0
+    about: "Dr. Van der Merwe is a dedicated paediatrician committed to the health and wellbeing of children from birth through adolescence."
+    hospital: "Red Cross War Memorial Children's Hospital"
+    isAvailable: true
+    availableDays: ["Monday", "Tuesday", "Thursday", "Friday"]
+    languages: ["English", "Afrikaans"]
+
+  DOCTOR 5
+  Document ID: (auto-generate)
+  Fields:
+    uid: "doctor_005"
+    name: "Fatima Hassan"
+    email: "dr.fatima@telecure.com"
+    specialty: "Psychiatrist"
+    qualification: "MBChB, FCPsych(SA)"
+    experience: 9
+    rating: 4.8
+    reviewCount: 156
+    consultationFee: 700.0
+    about: "Dr. Hassan is a compassionate psychiatrist focusing on anxiety, depression, PTSD, and mood disorders with a holistic, patient-centred approach."
+    hospital: "Weskoppies Psychiatric Hospital"
+    isAvailable: true
+    availableDays: ["Monday", "Wednesday", "Thursday"]
+    languages: ["English", "Afrikaans", "Arabic"]
+*/

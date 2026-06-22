@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#1E88E5</color>
+    <color name="accent">#00BCD4</color>
+    <color name="accent_light">#4DD0E1</color>
+
+    <!-- Teal variant -->
+    <color name="teal_primary">#00897B</color>
+    <color name="teal_light">#26A69A</color>
+
+    <!-- Background Colors -->
+    <color name="background">#F5F7FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#5C6270</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="status_pending">#FF9800</color>
+    <color name="status_confirmed">#4CAF50</color>
+    <color name="status_completed">#2196F3</color>
+    <color name="status_cancelled">#F44336</color>
+
+    <!-- Chat Colors -->
+    <color name="bubble_sent">#1565C0</color>
+    <color name="bubble_received">#ECEFF1</color>
+    <color name="bubble_bot">#E8F5E9</color>
+    <color name="bubble_user">#E3F2FD</color>
+
+    <!-- Misc -->
+    <color name="divider">#E0E0E0</color>
+    <color name="red_error">#D32F2F</color>
+    <color name="green_success">#388E3C</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="overlay">#80000000</color>
+    <color name="ripple">#1F1565C0</color>
+</resources>

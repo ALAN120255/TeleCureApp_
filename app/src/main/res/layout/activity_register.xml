@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Create Account" android:textSize="28sp" android:textStyle="bold"
+            android:textColor="@color/text_primary" android:layout_marginTop="20dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Join TeleCure for better healthcare" android:textSize="14sp"
+            android:textColor="@color/text_secondary" android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"/>
+
+        <androidx.cardview.widget.CardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" app:cardCornerRadius="16dp"
+            app:cardElevation="6dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+
+                <!-- Common fields -->
+                <com.google.android.material.textfield.TextInputLayout style="@style/InputLayout"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="@string/full_name">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/etName"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textPersonName" android:imeOptions="actionNext"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/InputLayout"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp" android:hint="@string/email">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/etEmail"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textEmailAddress" android:imeOptions="actionNext"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/InputLayout"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp" android:hint="@string/phone_number">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/etPhone"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="phone" android:imeOptions="actionNext"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/InputLayout"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp" android:hint="@string/password"
+                    app:passwordToggleEnabled="true">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/etPassword"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textPassword" android:imeOptions="actionNext"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/InputLayout"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp" android:hint="@string/confirm_password"
+                    app:passwordToggleEnabled="true">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/etConfirmPassword"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textPassword" android:imeOptions="actionDone"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Role picker -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/i_am_a" android:textColor="@color/text_secondary"
+                    android:layout_marginTop="16dp"/>
+
+                <RadioGroup android:id="@+id/rgUserType" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:orientation="horizontal"
+                    android:layout_marginTop="4dp" android:layout_marginBottom="4dp">
+                    <RadioButton android:id="@+id/rbPatient" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="@string/patient"
+                        android:textColor="@color/text_primary" android:checked="true"/>
+                    <RadioButton android:id="@+id/rbDoctor" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="@string/doctor"
+                        android:textColor="@color/text_primary" android:layout_marginStart="24dp"/>
+                </RadioGroup>
+
+                <!-- Doctor-only fields (hidden until Doctor radio is selected) -->
+                <LinearLayout android:id="@+id/layoutDoctorFields"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:visibility="gone">
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Specialty" android:textColor="@color/text_secondary"
+                        android:textSize="14sp" android:layout_marginTop="14dp"
+                        android:layout_marginBottom="6dp"/>
+
+                    <Spinner android:id="@+id/spinnerSpecialty"
+                        android:layout_width="match_parent" android:layout_height="52dp"
+                        android:background="@drawable/spinner_bg" android:padding="8dp"/>
+
+                    <com.google.android.material.textfield.TextInputLayout style="@style/InputLayout"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp" android:hint="Qualification (e.g. MBChB, FCFP)">
+                        <com.google.android.material.textfield.TextInputEditText android:id="@+id/etQualification"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:inputType="textCapWords" android:imeOptions="actionNext"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout style="@style/InputLayout"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp" android:hint="Hospital / Clinic name">
+                        <com.google.android.material.textfield.TextInputEditText android:id="@+id/etHospital"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:inputType="textCapWords" android:imeOptions="actionNext"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout style="@style/InputLayout"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp" android:hint="Consultation fee (R)">
+                        <com.google.android.material.textfield.TextInputEditText android:id="@+id/etConsultationFee"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:inputType="numberDecimal" android:imeOptions="actionDone"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnRegister"
+                    style="@style/PrimaryButton" android:layout_width="match_parent"
+                    android:layout_height="52dp" android:text="@string/register"
+                    android:layout_marginTop="20dp"/>
+
+                <ProgressBar android:id="@+id/progressBar" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:layout_gravity="center"
+                    android:layout_marginTop="8dp" android:visibility="gone"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView android:id="@+id/tvLogin" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="@string/already_have_account"
+            android:textColor="@color/primary" android:padding="8dp"
+            android:layout_gravity="center" android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+</ScrollView>
